@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RearCanvas — Privacy Policy, Terms &amp; Legal Notice</title>
+  <style>
+    :root {
+      --bg: #0b101b;
+      --surface: #131b2e;
+      --surface-alt: #1b2640;
+      --text: #e6ecf8;
+      --muted: #9db0cf;
+      --accent: #5ba4ff;
+      --accent-soft: rgba(91, 164, 255, 0.14);
+      --border: #243252;
+      --ok: #4ade80;
+      --warn: #ffd166;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fc;
+        --surface: #ffffff;
+        --surface-alt: #eef2fa;
+        --text: #101828;
+        --muted: #475467;
+        --accent: #1d4ed8;
+        --accent-soft: rgba(29, 78, 216, 0.08);
+        --border: #d8e1f0;
+        --ok: #15803d;
+        --warn: #b45309;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(74, 222, 128, 0.15);
+      color: var(--ok);
+    }
+    a {
+      color: var(--accent);
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>RearCanvas</h1>
+          <p class="subtitle">Privacy Policy / Terms of Use / Legal Notice (プライバシーポリシー・利用規約・特定商取引法に基づく表記)</p>
+        </div>
+        <div class="lang-toggle" role="tablist" aria-label="Language switch">
+          <button id="btn-ja" class="lang-btn active" type="button" onclick="setLang('ja')">日本語</button>
+          <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+      <nav id="nav-ja">
+        <a href="#ja-privacy">プライバシーポリシー</a>
+        <a href="#ja-data-safety">データ安全性の詳細</a>
+        <a href="#ja-terms">利用規約・免責事項</a>
+        <a href="#ja-tokushoho">特定商取引法に基づく表記</a>
+      </nav>
+      <nav id="nav-en" class="hidden">
+        <a href="#en-privacy">Privacy Policy</a>
+        <a href="#en-data-safety">Data Safety Details</a>
+        <a href="#en-terms">Terms &amp; Disclaimer</a>
+        <a href="#en-contact">Contact &amp; Billing</a>
+      </nav>
+    </header>
+
+    <!-- ===================== JAPANESE ===================== -->
+    <main id="content-ja">
+      <section id="ja-privacy">
+        <h2>1. プライバシーポリシー</h2>
+        <p><span class="badge">広告なし・トラッキングなし・端末内完結</span></p>
+        <p>
+          <strong>RearCanvas</strong>（パッケージ名：<code>com.rearcanvas.app</code>、以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本アプリは、写真・動画・GIF・通知内容を開発者サーバーや第三者へ送信・収集することは一切ありません。
+        </p>
+
+        <h3>取り扱うデータと利用目的</h3>
+        <ul>
+          <li><strong>写真・動画・フォルダ（Photo Picker / SAF）</strong>：背面ディスプレイ向けのサイズ最適化・スライドショー表示・GIFアニメ作成のため、端末内メモリおよびアプリ専用ストレージ内でのみ処理します。外部サーバーへアップロードされることはありません。</li>
+          <li><strong>通知内容（通知アクセス権限：任意）</strong>：ユーザーが「背面ディスプレイに通知を表示」を有効にし、かつ通知アクセスを許可した場合に限り、新着通知のタイトル・本文を背面ディスプレイ上のバナー表示のため一時的にメモリ内で処理します。ログ保存や外部送信は一切行いません。</li>
+          <li><strong>位置情報（おおよその位置：任意）</strong>：ユーザーが天気ウィジェットで「現在地」を選択した場合のみ、おおよその緯度・経度（小数点以下4桁へ丸めた概算座標）を取得し、気象データ取得のためにノルウェー気象研究所の気象API（<strong>MET Norway Locationforecast 2.0</strong>：<code>https://api.met.no/</code>、CC BY 4.0）へ座標のみを送信します。都市名の手動選択を利用すれば位置情報権限は不要です。</li>
+          <li><strong>アプリ内課金情報</strong>：Proプランの購入および復元処理は Google Play 課金システム（Google Play Billing）を通じて処理されます。クレジットカード情報等の決済情報を本アプリが取得・保存することはありません。</li>
+        </ul>
+
+        <h3>第三者提供・解析SDK・広告について</h3>
+        <ul>
+          <li>広告SDK、行動トラッキングSDK、ユーザープロファイリング機能は一切組み込んでいません。</li>
+          <li>天気機能利用時に MET Norway (<code>api.met.no</code>) へ気象取得リクエストを送信する以外の外部通信は行いません（Weather data from MET Norway, CC BY 4.0）。</li>
+        </ul>
+      </section>
+
+      <section id="ja-data-safety">
+        <h2>2. Google Play「データ安全性」対応一覧</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>データ種別</th>
+              <th>端末外への送信</th>
+              <th>利用目的・保存方法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>写真・動画</td>
+              <td>なし（端末内完結）</td>
+              <td>背面壁紙最適化・GIF生成・スライドショー表示のみ</td>
+            </tr>
+            <tr>
+              <td>通知のテキスト</td>
+              <td>なし（端末内メモリのみ）</td>
+              <td>背面ディスプレイ上のリアルタイム通知バナー表示（任意機能）</td>
+            </tr>
+            <tr>
+              <td>おおよその位置情報</td>
+              <td>任意機能ON時のみ MET Norway へ概算座標送信</td>
+              <td>現在地の天気・気温取得（端末外へ個人識別子と紐づけて保存しません）</td>
+            </tr>
+            <tr>
+              <td>購入履歴・ライセンス状態</td>
+              <td>Google Play 課金システムのみ</td>
+              <td>Pro機能の有効化および再インストール時の購入復元</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="ja-terms">
+        <h2>3. 利用規約・免責事項</h2>
+        <ul>
+          <li>本アプリは独立した開発者による非公式のサードパーティ製カスタマイズアプリです。Xiaomi Inc.、Google LLC、その他各ハードウェアメーカーとは提携・承認関係にありません。各社名・製品名はそれぞれの所有者の商標または登録商標です。</li>
+          <li>本アプリは非Root環境（Shizuku 連携）で動作し、システム領域の改変は行いません。ただし、将来のOSアップデート（HyperOS / Android の仕様変更）により一部機能の挙動が変化または利用できなくなる場合があります。</li>
+          <li>有機EL（OLED）ディスプレイの保護のため、ピクセルシフト機能や省電力スケジュールを提供していますが、画面の焼き付きやバッテリー消耗、その他本アプリの利用により生じた損害について、法令で認められる範囲において開発者は責任を負いかねます。</li>
+          <li>背面ディスプレイ非搭載端末では、画面内プレビューモードとして動作します。ご購入前に無料機能・プレビューでご利用端末での動作をご確認ください。</li>
+        </ul>
+      </section>
+
+      <section id="ja-tokushoho">
+        <h2>4. 特定商取引法に基づく表記（日本国内向け）</h2>
+        <table>
+          <tbody>
+            <tr>
+              <th>販売業者 / 開発者名</th>
+              <td>白菜の味噌汁</td>
+            </tr>
+            <tr>
+              <th>所在地・電話番号</th>
+              <td>請求があった場合は遅滞なく開示します（下記メールアドレスまでご連絡ください）</td>
+            </tr>
+            <tr>
+              <th>連絡先メールアドレス</th>
+              <td><a href="mailto:puppetdesshi7@gmail.com">puppetdesshi7@gmail.com</a></td>
+            </tr>
+            <tr>
+              <th>販売価格</th>
+              <td>アプリ内購入画面および各販売ページ（Google Play / BOOTH 等）に表示された税込価格</td>
+            </tr>
+            <tr>
+              <th>商品代金以外の必要料金</th>
+              <td>アプリダウンロード・利用時のインターネット通信料はお客様負担となります</td>
+            </tr>
+            <tr>
+              <th>提供時期</th>
+              <td>決済完了後、即時アプリ内で利用可能となります</td>
+            </tr>
+            <tr>
+              <th>返品・キャンセルについて</th>
+              <td>デジタルコンテンツの性質上、決済完了後の返金は原則として各プラットフォーム（Google Play 等）の返金ポリシーに準じます。年額プランは次回更新日の24時間前までに Google Play の定期購入設定からいつでも解約できます。</td>
+            </tr>
+            <tr>
+              <th>動作環境</th>
+              <td>Android 11 以上（背面ディスプレイ実機表示には対応ハードウェアおよび Shizuku 連携が必要）</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <main id="content-en" class="hidden">
+      <section id="en-privacy">
+        <h2>1. Privacy Policy</h2>
+        <p><span class="badge">Zero Ads · Zero Trackers · On-Device First</span></p>
+        <p>
+          <strong>RearCanvas</strong> (Package ID: <code>com.rearcanvas.app</code>) is built with privacy by design. Your photos, videos, GIFs, and notification contents are processed strictly on your device and are never transmitted to or stored on any developer server.
+        </p>
+
+        <h3>Data Handled &amp; Purpose</h3>
+        <ul>
+          <li><strong>Photos, Videos &amp; Folders (Photo Picker / SAF)</strong>: Used solely on-device to optimize resolution/aspect ratio for the rear display, run slideshows, and generate animated GIFs. No media files are ever uploaded.</li>
+          <li><strong>Notification Content (Notification Listener — Optional)</strong>: Only when you explicitly enable rear notifications and grant notification access, incoming notification titles and messages are displayed ephemerally in RAM on the rear display. Nothing is logged to disk or sent off-device.</li>
+          <li><strong>Approximate Location (Optional)</strong>: Only if you choose "Current Location" in the Weather widget, approximate latitude/longitude coordinates (rounded to 4 decimal places) are sent directly to the Norwegian Meteorological Institute weather API (<strong>MET Norway Locationforecast 2.0</strong>: <code>https://api.met.no/</code>, CC BY 4.0) to fetch local weather conditions. You can also search and set a city manually without granting location permission.</li>
+          <li><strong>In-App Purchases</strong>: Pro upgrades and purchase restoration are handled securely by Google Play Billing. RearCanvas never sees or stores your payment card details.</li>
+        </ul>
+
+        <h3>Third-Party Sharing, Analytics &amp; Ads</h3>
+        <ul>
+          <li>RearCanvas contains <strong>no advertising SDKs</strong> and <strong>no behavioral analytics or tracking SDKs</strong>.</li>
+          <li>No external network requests are made except optional weather lookups to MET Norway (<code>api.met.no</code>; Weather data from MET Norway, CC BY 4.0) and Google Play Billing verification.</li>
+        </ul>
+      </section>
+
+      <section id="en-data-safety">
+        <h2>2. Google Play Data Safety Summary</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Transmitted Off-Device?</th>
+              <th>Purpose &amp; Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Photos &amp; Videos</td>
+              <td>No (100% on-device)</td>
+              <td>Rear display wallpaper framing, slideshow, and GIF creation</td>
+            </tr>
+            <tr>
+              <td>Notifications</td>
+              <td>No (ephemeral in RAM only)</td>
+              <td>Optional camera-safe rear notification banner display</td>
+            </tr>
+            <tr>
+              <td>Approximate Location</td>
+              <td>Only when GPS Weather is enabled (to MET Norway)</td>
+              <td>Fetching current weather forecast; not linked to personal identity</td>
+            </tr>
+            <tr>
+              <td>Purchase History</td>
+              <td>Handled by Google Play Billing</td>
+              <td>Pro entitlement verification and cross-device purchase restoration</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="en-terms">
+        <h2>3. Terms of Use &amp; Disclaimer</h2>
+        <ul>
+          <li>RearCanvas is an independent, unofficial third-party customization app. It is not affiliated with, endorsed by, or sponsored by Xiaomi Inc., Google LLC, or any device manufacturer. All product names and trademarks belong to their respective owners.</li>
+          <li>RearCanvas operates without root access (using the optional Shizuku bridge) and does not modify system partitions. However, future OS updates (such as HyperOS or Android policy changes) may alter secondary display behavior.</li>
+          <li>OLED burn-in mitigation features (pixel shifting and power-saving schedules) are provided, but the developer is not liable for display burn-in, battery wear, or indirect damages to the maximum extent permitted by applicable law.</li>
+          <li>On single-screen devices without a physical secondary display, RearCanvas functions in interactive Preview Mode. Please test compatibility with the free features before purchasing Pro.</li>
+        </ul>
+      </section>
+
+      <section id="en-contact">
+        <h2>4. Billing, Refunds &amp; Support</h2>
+        <ul>
+          <li><strong>Developer</strong>: Miso soup with napa cabbage (白菜の味噌汁)</li>
+          <li><strong>Subscriptions &amp; Lifetime Unlock</strong>: Subscriptions auto-renew unless canceled at least 24 hours before the end of the current billing period via Google Play Subscriptions. Refunds follow Google Play's standard refund policy.</li>
+          <li><strong>Developer Support Email</strong>: <a href="mailto:puppetdesshi7@gmail.com">puppetdesshi7@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Effective Date: 2026-12-14 &nbsp;|&nbsp; RearCanvas (<code>com.rearcanvas.app</code>)</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isJa = lang === 'ja';
+      document.documentElement.lang = lang;
+      document.getElementById('content-ja').classList.toggle('hidden', !isJa);
+      document.getElementById('content-en').classList.toggle('hidden', isJa);
+      document.getElementById('nav-ja').classList.toggle('hidden', !isJa);
+      document.getElementById('nav-en').classList.toggle('hidden', isJa);
+      document.getElementById('btn-ja').classList.toggle('active', isJa);
+      document.getElementById('btn-en').classList.toggle('active', !isJa);
+    }
+    if (navigator.language && !navigator.language.toLowerCase().startsWith('ja')) {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
