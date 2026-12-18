@@ -207,6 +207,7 @@
         <ul>
           <li><strong>写真・動画・フォルダ（Photo Picker / SAF）</strong>：背面ディスプレイ向けのサイズ最適化・スライドショー表示・GIFアニメ作成のため、端末内メモリおよびアプリ専用ストレージ内でのみ処理します。外部サーバーへアップロードされることはありません。</li>
           <li><strong>通知内容（通知アクセス権限：任意）</strong>：ユーザーが「背面ディスプレイに通知を表示」を有効にし、かつ通知アクセスを許可した場合に限り、新着通知のタイトル・本文を背面ディスプレイ上のバナー表示のため一時的にメモリ内で処理します。ログ保存や外部送信は一切行いません。</li>
+          <li><strong>カレンダー予定（<code>READ_CALENDAR</code>：任意）</strong>：ユーザーが「次の予定を1行表示」ウィジェットを有効にし、かつカレンダー権限を許可した場合に限り、24時間以内の次の予定のタイトルと開始時刻を端末内メモリのみで読み取ります。ストレージへの保存や外部送信は一切行いません。</li>
           <li><strong>位置情報（おおよその位置：任意）</strong>：ユーザーが天気ウィジェットで「現在地」を選択した場合のみ、おおよその緯度・経度（小数点以下4桁へ丸めた概算座標）を取得し、気象データ取得のためにノルウェー気象研究所の気象API（<strong>MET Norway Locationforecast 2.0</strong>：<code>https://api.met.no/</code>、CC BY 4.0）へ座標のみを送信します。都市名の手動選択を利用すれば位置情報権限は不要です。</li>
           <li><strong>アプリ内課金情報</strong>：Proプランの購入および復元処理は Google Play 課金システム（Google Play Billing）を通じて処理されます。クレジットカード情報等の決済情報を本アプリが取得・保存することはありません。</li>
         </ul>
@@ -238,6 +239,11 @@
               <td>通知のテキスト</td>
               <td>なし（端末内メモリのみ）</td>
               <td>背面ディスプレイ上のリアルタイム通知バナー表示（任意機能）</td>
+            </tr>
+            <tr>
+              <td>カレンダー予定</td>
+              <td>なし（端末内メモリのみ）</td>
+              <td>24時間以内の次の予定を1行表示（任意機能・<code>READ_CALENDAR</code> 許可時のみ）</td>
             </tr>
             <tr>
               <td>おおよその位置情報</td>
@@ -297,7 +303,7 @@
             </tr>
             <tr>
               <th>動作環境</th>
-              <td>Android 11 以上（背面ディスプレイ実機表示には対応ハードウェアおよび Shizuku 連携が必要）</td>
+              <td>Android 12 以上（背面ディスプレイ実機表示には対応ハードウェアおよび Shizuku 連携が必要）</td>
             </tr>
           </tbody>
         </table>
@@ -317,6 +323,7 @@
         <ul>
           <li><strong>Photos, Videos &amp; Folders (Photo Picker / SAF)</strong>: Used solely on-device to optimize resolution/aspect ratio for the rear display, run slideshows, and generate animated GIFs. No media files are ever uploaded.</li>
           <li><strong>Notification Content (Notification Listener — Optional)</strong>: Only when you explicitly enable rear notifications and grant notification access, incoming notification titles and messages are displayed ephemerally in RAM on the rear display. Nothing is logged to disk or sent off-device.</li>
+          <li><strong>Calendar Events (<code>READ_CALENDAR</code> — Optional)</strong>: Only when you explicitly enable the optional "Next Calendar Event" widget and grant calendar permission, the title and start time of upcoming events within 24 hours are read strictly on-device in RAM to show a single-line preview. Nothing is stored on disk or transmitted off-device.</li>
           <li><strong>Approximate Location (Optional)</strong>: Only if you choose "Current Location" in the Weather widget, approximate latitude/longitude coordinates (rounded to 4 decimal places) are sent directly to the Norwegian Meteorological Institute weather API (<strong>MET Norway Locationforecast 2.0</strong>: <code>https://api.met.no/</code>, CC BY 4.0) to fetch local weather conditions. You can also search and set a city manually without granting location permission.</li>
           <li><strong>In-App Purchases</strong>: Pro upgrades and purchase restoration are handled securely by Google Play Billing. RearCanvas never sees or stores your payment card details.</li>
         </ul>
@@ -348,6 +355,11 @@
               <td>Notifications</td>
               <td>No (ephemeral in RAM only)</td>
               <td>Optional camera-safe rear notification banner display</td>
+            </tr>
+            <tr>
+              <td>Calendar Events</td>
+              <td>No (ephemeral in RAM only)</td>
+              <td>Optional single-line next event within 24 hours (only when <code>READ_CALENDAR</code> is granted)</td>
             </tr>
             <tr>
               <td>Approximate Location</td>
@@ -384,7 +396,7 @@
     </main>
 
     <footer>
-      <p>Effective Date: 2026-12-14 &nbsp;|&nbsp; RearCanvas (<code>com.rearcanvas.app</code>)</p>
+      <p>Effective Date: 2026-12-18 &nbsp;|&nbsp; RearCanvas (<code>com.rearcanvas.app</code>)</p>
     </footer>
   </div>
 
